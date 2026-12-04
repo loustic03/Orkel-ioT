@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.1",
+  "derniere": "V2.0.2",
   "versions": [
+    {
+      "version": "V2.0.2",
+      "date": "2026-12-04",
+      "notes": "Capacité utile de la batterie : réglage déplacé dans la tuile Batterie, sous le choix de la batterie (il était dans le bloc de l'écran JC3248W535, invisible sur un ESP32-S3) ; il sert aux préconisations (réserve de nuit, charge de nuit, décharge au plus juste).",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.2/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "838c877b439fa90ee18cc66570449a63",
+        "jc3248w535": "0f14f04441d7678b0c3001650a2b869e"
+      }
+    },
     {
       "version": "V2.0.1",
       "date": "2026-11-29",

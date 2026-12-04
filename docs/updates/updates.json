@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.0",
+  "derniere": "V2.0.1",
   "versions": [
+    {
+      "version": "V2.0.1",
+      "date": "2026-11-29",
+      "notes": "Tempo : la nuit qui précède un jour rouge, la batterie est gardée (pas de décharge en heures creuses) jusqu'à 5h45, pour arriver pleine aux heures pleines rouges (Zendure et Izypower, case dans la tuile Batterie, cochée par défaut). Izypower : passage en mode manuel puis consigne (charge qui ne démarrait pas sans « Valider » dans l'appli), valeur de charge renvoyée une fois si la batterie reste à 0 W, message Telegram quand un réglage fait dans l'appli est annulé par Orkel-ioT. Heures creuses : choix de la plage où charger sur le réseau (plage 1, plage 2 ou les deux ; plage 1 par défaut, pour laisser la place au soleil si la plage 2 est dans la journée) ; rappel des horaires et lien vers leur réglage dans la tuile Batterie. Connexions sécurisées en PSRAM (mémoire interne libérée). Recherche de mise à jour une fois par jour (la nuit). Couleur Tempo : plus d'appel à RTE une fois la couleur du lendemain connue. Échec « GitHub ne répond pas » : raison détaillée et mémoire libre. Surplus perdu au réseau : envoyé au ballon aussi avec Zendure, ou batterie éteinte / non lue. Zendure en « Ballon d'abord » : le petit surplus va bien au ballon. Réglages protégés (plus de reformatage automatique, Wi-Fi gardé en secours). Accueil : consommation de la maison juste avec une Zendure. Préconisations : le contrôle « SOC ballon / SOC maxi » se tait quand le surplus vers le ballon est coupé. Pages réorganisées : une page Routeurs (une carte par routeur, liaison MQTT commune), une page Charges des routeurs (usage de chaque charge, règles, partage du surplus avec la batterie) ; réglages inutiles grisés avec la raison. Priorité du jour : bouton de l'accueil pour inverser batterie / charges jusqu'à minuit, et « jour peu ensoleillé » (seuil en kWh réglable par charge, proposé ou automatique). Décharge au plus juste (conseil ou automatique) et consommation corrigée selon la température. Routeur 1 : commande par « Mode » (Inactif / mode actif) possible, comme le 2e routeur. Guide de paramétrage : nouveau chapitre 18.",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.1/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "70de4ac54ac2c8fd324f4674ec8ac3a4",
+        "jc3248w535": "b450e0305ba58bbca22ab26a5658356a"
+      }
+    },
     {
       "version": "V2.0.0",
       "date": "2026-11-22",

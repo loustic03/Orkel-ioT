@@ -1,5 +1,9 @@
 # Versions
 
+## V2.0.2
+- **Capacité utile de la batterie (kWh)** : réglage déplacé dans la **tuile 🔋 Batterie**, sous le choix de la batterie, pour toutes les cartes et toutes les marques. Il était dans le bloc « Écran intégré » de la page Système, qui n'apparaît qu'avec la carte JC3248W535 : sur un ESP32-S3, impossible de le renseigner, alors que les préconisations (réserve de nuit, charge de nuit, décharge au plus juste) en ont besoin. Zendure : à 0, la capacité des packs est toujours prise.
+- **Guide de paramétrage** : le tableau du chapitre 18 indique le nouvel emplacement.
+
 ## V2.0.1
 - **🔴 Veille d'un jour Tempo rouge : garder la batterie** (tuile Batterie, Zendure et Izypower, cochée par défaut) : la nuit qui précède un jour rouge, après la charge en heures creuses (ou sans charge), la batterie ne se décharge plus en heures creuses ; elle arrive pleine aux heures pleines rouges. Retour au fonctionnement habituel à 5h45 (le cloud Izypower met quelques minutes à transmettre).
 - **🔋➕ Surplus perdu au réseau : l'envoyer au ballon** (page Batterie, bloc « Priorité batterie / eau chaude », en « Batterie d'abord ») : maintenant aussi pour **Zendure**, et aussi quand le SOC est inconnu. Si du surplus part au réseau (400 W pendant 30 s, réglable) alors que la batterie n'est pas à sa cible, c'est qu'elle ne le prend pas (charge à son maximum, se limite d'elle-même, éteinte, débranchée, liaison perdue) : le F1ATB est libéré pour ce surplus, rebloqué dès que le réseau fournit (ou, Zendure pilotée, si la batterie se remet à charger : pas de nouvel essai pendant 15 min). Coché par défaut sur une nouvelle installation ; préconisation s'il est décoché. Texte d'aide réécrit.

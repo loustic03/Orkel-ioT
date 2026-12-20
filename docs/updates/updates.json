@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.2",
+  "derniere": "V2.0.3",
   "versions": [
+    {
+      "version": "V2.0.3",
+      "date": "2026-12-20",
+      "notes": "Test réel de la charge de nuit (page Batterie) : Orkel-ioT lance la charge sur le réseau comme la veille d'un jour Tempo rouge, vérifie que la batterie charge vraiment, mesure les délais (cloud Izypower), puis reprend le pilotage normal. Contrat Tempo : heures Tempo affichées, couleurs de demain au choix pour la charge de nuit, charge de secours si la batterie ne tiendrait pas jusqu'au soleil. Routeurs : lecture du fichier de paramètres d'un F1ATB (nom MQTT, titre et n° de l'action, version, sonde) avec vérification de la liaison, et ligne qui dit si les messages de chaque routeur arrivent. Carte microSD (JC3248W535) : journée complète jusqu'à minuit, journal (logs) et diagnostics du soir et sur panne enregistrés sur la carte, ménage automatique (durée réglable page Bilan). Réglage du broker MQTT déplacé page Système. Izypower : option « batterie pleine : laisser sortir la production de ses panneaux » (décharge voulue au lieu de la veille) et lecture locale de la batterie (fabrication Indevolt), commandes toujours par le cloud. Panneaux de la batterie affichés (Zendure à entrées PV, Izypower local) et observation « batterie pleine : ses panneaux sont-ils coupés ? » écrite dans le bilan. Corrigé : la journée en cours repartait de zéro après un redémarrage (activation du routeur 2, mise à jour, coupure) ; bilan du jour enregistré avant chaque redémarrage voulu.",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.3/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "df1c1dd0aed541f529c4b1d5d0e0d2b3",
+        "jc3248w535": "b1e8125b501dbc11d746b4f6180c728d"
+      }
+    },
     {
       "version": "V2.0.2",
       "date": "2026-12-04",

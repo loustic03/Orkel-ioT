@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.3",
+  "derniere": "V2.0.5",
   "versions": [
+    {
+      "version": "V2.0.5",
+      "date": "2026-12-23",
+      "notes": "Tableau de bord (téléphone et PC) : schéma des flux animé, batterie, ballon, tuiles de mode, statistiques 7 et 30 jours ; ouvert directement sur un téléphone. Vue murale plein écran pour une tablette ou un écran de domotique (800 × 480), très sombre la nuit, bouton de retour vers la domotique. Tablette murale : charge de sa batterie pilotée par une prise (Shelly ou MQTT), entre deux niveaux et de préférence avec le surplus. Routeur xlyric (cartes APPER) : routeur sur TTGO ou dimmer en routeur, 1 à 3 dimmers, lecture et commandes en HTTP. 2e charge « en premier » : durées minimales (libre 5 min, bloquée 2 min) pour laisser son routeur démarrer (fin du va-et-vient et des pics d'injection) ; ballon libéré batterie à sa charge maxi : rebloqué seulement si le réseau fournit depuis 60 s. Izypower : la veille est contrôlée par la lecture locale, renvoyée si la batterie se décharge encore, message Telegram si elle n'obéit pas. Guide de paramétrage : pages 65 à 67.",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.5/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "e132bbb05de84a8f146012e50a649f1b",
+        "jc3248w535": "bf6969ee43aff39f2471e5c658b9e4e2"
+      }
+    },
     {
       "version": "V2.0.3",
       "date": "2026-12-20",

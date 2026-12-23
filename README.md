@@ -10,6 +10,8 @@ Il fonctionne seul, sans domotique, et sait aussi s'intégrer à une domotique p
 - Il sert à optimiser l'usage d'une batterie par rapport au routeur F1ATB, pour ceux qui n'ont pas de domotique.
 - Il envoie ses informations à l'[afficheur-routeur](https://github.com/loustic03/Afficheur-routeur) (avec un écran « déporté Orkel-ioT » à poser à côté de la batterie).
 - **Avec ou sans F1ATB** : sans routeur, Orkel-ioT pilote seulement la batterie, avec le compteur lu sur un Shelly EM / Pro 3EM, par MQTT ou sur le cloud Izypower.
+- **Routeur xlyric** (V2.0.5) : Orkel-ioT pilote aussi le routeur solaire de Cyril (cartes de l'association [APPER](https://www.helloasso.com/associations/apper)), sur TTGO avec 1 à 3 dimmers ou en « dimmer en routeur », en HTTP sur le réseau local.
+- **Tableau de bord et vue murale** (V2.0.4) : page visuelle pour le téléphone et le PC (/tableau), et plein écran pour une tablette murale ou une domotique (/mur), avec pilotage de la charge de la tablette.
 - **Charges pilotées par relais** (V1.9.0, bêta) : jusqu'à 3 charges sans routeur (ballon avec son thermostat, spa, radiateur…) commandées par un **Shelly** (Gen2 / Gen3 / Pro ou 1re génération) ou un **topic MQTT**, avec leur calendrier (Interdit / Autorisé / Forcé), les heures creuses et Tempo, la marche sur le surplus solaire et une marche forcée depuis l'accueil.
 - **ESP32 classique** : la **V1.8.3** est sa dernière version complète (mémoire presque pleine) ; ensuite, corrections seulement. Les nouveautés arrivent sur **ESP32-S3** (N8R8 / N16R8) et **JC3248W535**.
 - **Mesure de la production** (V1.8.3) : OpenDTU (Hoymiles), Shelly (EM, Pro EM, Pro 3EM, Plus PM), Enphase (Envoy / IQ Gateway), JSY-MK-194T ou JSY-MK-333 branché directement sur Orkel-ioT, ou toute source MQTT / HTTP. La batterie peut aussi être mesurée côté maison (Shelly ou JSY) pour connaître les pertes de son onduleur.
@@ -33,7 +35,7 @@ Il fonctionne seul, sans domotique, et sait aussi s'intégrer à une domotique p
 
 <p align="center"><img src="docs/apercu_accueil.png" width="480" alt="Page d'accueil d'Orkel-ioT"></p>
 
-Version actuelle : **V2.0.3** · Auteur : [loustic03](https://github.com/loustic03) (je suis aussi l'auteur de l'afficheur F1ATB) — voir [CHANGELOG.md](CHANGELOG.md).
+Version actuelle : **V2.0.5** · Auteur : [loustic03](https://github.com/loustic03) (je suis aussi l'auteur de l'afficheur F1ATB) — voir [CHANGELOG.md](CHANGELOG.md).
 
 ## 📖 Guide
 

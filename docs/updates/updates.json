@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.6",
+  "derniere": "V2.0.7",
   "versions": [
+    {
+      "version": "V2.0.7",
+      "date": "2026-12-29",
+      "notes": "Marstek en Modbus : lecture et pilotage (bêta). Nouvelle liaison Modbus TCP par le réseau (Venus V3 branchée en Ethernet, ou passerelle RS485 ↔ Wi-Fi pour une V1/V2), en plus du câble RS485. Venus E V3 : registres reconnus tout seuls (SOC 37005, puissance 30001), ou choisis à la main ; avant, une V3 en RS485 pouvait donner un SOC et une puissance faux. Pilotage (case « Laisser Orkel-ioT régler la batterie », décochée par défaut) avec les règles de l'Izypower : la batterie garde son mode habituel (anti-injection avec son compteur CT) ; Orkel-ioT ne change que ses puissances maxi (garder, veille) ou la passe en charge / décharge forcée, seulement quand la consigne change, avec relecture ; réglages d'origine relevés puis remis à l'arrêt du pilotage. API locale : modèle et firmware lus ; Venus C et E 2.0 lues toutes les 60 s au moins ; conseil de mise à jour d'un firmware ancien. État MQTT : nouveau champ « pvb » (panneaux branchés sur la batterie, à part de la production) pour l'afficheur F1ATB V4.15. Guide page 69.",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.7/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "cb171ae8bd97ed3ea9545c04972d9d15",
+        "jc3248w535": "f4625b69286477cb0f0159eadb81701b"
+      }
+    },
     {
       "version": "V2.0.6",
       "date": "2026-12-27",

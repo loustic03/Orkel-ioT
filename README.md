@@ -10,6 +10,7 @@ Il fonctionne seul, sans domotique, et sait aussi s'intégrer à une domotique p
 - Il sert à optimiser l'usage d'une batterie par rapport au routeur F1ATB, pour ceux qui n'ont pas de domotique.
 - Il envoie ses informations à l'[afficheur-routeur](https://github.com/loustic03/Afficheur-routeur) (avec un écran « déporté Orkel-ioT » à poser à côté de la batterie).
 - **Avec ou sans F1ATB** : sans routeur, Orkel-ioT pilote seulement la batterie, avec le compteur lu sur un Shelly EM / Pro 3EM, par MQTT ou sur le cloud Izypower.
+- **Marstek en Modbus** (V2.0.7) : câble RS485 ou réseau (Modbus TCP, Venus V3 en Ethernet), registres des Venus V3, et pilotage (bêta) avec peu d'écritures.
 - **Écrêtage Linky** (V2.0.6) : sur des créneaux choisis (repas de fête…), la batterie sert de réserve pour ne pas dépasser la puissance souscrite, avec délestage du ballon et des charges.
 - **Routeur xlyric** (V2.0.5) : Orkel-ioT pilote aussi le routeur solaire de Cyril (cartes de l'association [APPER](https://www.helloasso.com/associations/apper)), sur TTGO avec 1 à 3 dimmers ou en « dimmer en routeur », en HTTP sur le réseau local.
 - **Tableau de bord et vue murale** (V2.0.4) : page visuelle pour le téléphone et le PC (/tableau), et plein écran pour une tablette murale ou une domotique (/mur), avec pilotage de la charge de la tablette.
@@ -36,7 +37,7 @@ Il fonctionne seul, sans domotique, et sait aussi s'intégrer à une domotique p
 
 <p align="center"><img src="docs/apercu_accueil.png" width="480" alt="Page d'accueil d'Orkel-ioT"></p>
 
-Version actuelle : **V2.0.6** · Auteur : [loustic03](https://github.com/loustic03) (je suis aussi l'auteur de l'afficheur F1ATB) — voir [CHANGELOG.md](CHANGELOG.md).
+Version actuelle : **V2.0.7** · Auteur : [loustic03](https://github.com/loustic03) (je suis aussi l'auteur de l'afficheur F1ATB) — voir [CHANGELOG.md](CHANGELOG.md).
 
 ## 📖 Guide
 

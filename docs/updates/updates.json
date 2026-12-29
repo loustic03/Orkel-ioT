@@ -1,6 +1,20 @@
 {
-  "derniere": "V2.0.5",
+  "derniere": "V2.0.6",
   "versions": [
+    {
+      "version": "V2.0.6",
+      "date": "2026-12-27",
+      "notes": "Écrêtage Linky : créneaux ponctuels (date, heure de début et de fin) pendant lesquels la batterie sert de réserve pour les pics : elle ne fournit que ce qui dépasse la puissance souscrite moins 5 % et ne charge qu'avec le soleil. Préparation à partir d'une date et d'une heure choisies (par défaut la veille à 22 h) : charge à 100 % sur le réseau (en heures creuses s'il y en a d'ici le créneau), puis batterie gardée pleine ; calendrier de la batterie ignoré ; charge forcée ou équilibrage arrêté au début du créneau. Délestage du ballon (chauffe forcée) et des charges par relais au-dessus de 90 % de la puissance souscrite ; messages Telegram à chaque étape et en cas de dépassement. Page Batterie, bloc « Écrêtage Linky » ; guide page 68. Cascade de deux charges : le second, une fois libéré, le reste au moins 5 min ; il n'est rebloqué que si le réseau fournit depuis 60 s ou si le premier reste sous 30 % pendant 2 min (fin du va-et-vient quand les deux se partagent le surplus).",
+      "url": "https://github.com/loustic03/Orkel-ioT/releases/download/v2.0.6/",
+      "fichiers": {
+        "esp32s3_8mo": "OTA_ESP32-S3_8Mo_Orkel-ioT.ino.bin",
+        "jc3248w535": "OTA_JC3248W535_Orkel-ioT.ino.bin"
+      },
+      "md5": {
+        "esp32s3_8mo": "bee5d117e7d703c3f235124838009fa2",
+        "jc3248w535": "1974d4a8e8265e13289053eaf68c38c3"
+      }
+    },
     {
       "version": "V2.0.5",
       "date": "2026-12-23",

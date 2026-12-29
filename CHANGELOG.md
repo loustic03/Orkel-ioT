@@ -1,5 +1,16 @@
 # Versions
 
+## V2.0.6
+- **🛡️ Écrêtage Linky** (page Batterie, bloc « Écrêtage Linky ») : pour un jour de forte consommation (repas de fête : four, plaques, chauffage…) sans dépasser la **puissance souscrite** de la page Tarifs & économies. Jusqu'à 5 créneaux ponctuels (date, heure de début, heure de fin, éventuellement après minuit), effacés tout seuls une fois passés.
+  - **Préparation**, à partir d'une date et d'une heure choisies pour chaque créneau (par défaut la veille à 22 h) : la batterie est **chargée à 100 % sur le réseau** (seulement en heures creuses s'il y en a d'ici le créneau, au moins 2 h ; sinon tout de suite), puis **gardée pleine** (pas de décharge, le soleil peut la recharger) jusqu'au créneau.
+  - **Le calendrier de la batterie est ignoré** pendant la préparation et le créneau (ainsi que la charge de nuit, la décharge au plus juste, le remplissage solaire et les conseils de l'intelligence) ; une **charge forcée ou un équilibrage** encore en cours **s'arrête au début du créneau**.
+  - **Pendant le créneau** (Zendure) : la batterie sert de réserve pour les pics : elle ne fournit que ce qui dépasse le seuil (puissance souscrite moins 5 %) et revient à l'arrêt en dessous ; elle ne charge qu'avec l'injection, jamais sur le réseau. Le créneau passe avant le calendrier de la batterie, les heures creuses et le remplissage solaire.
+  - **Délestage** : au-dessus de 90 % de la puissance souscrite, la chauffe forcée du ballon et les charges par relais en automatique sont coupées, jusqu'à ce qu'on repasse sous 80 % depuis 2 min.
+  - **Telegram** : message à chaque étape (préparation, batterie pleine, début du créneau), et alerte si la puissance souscrite est dépassée malgré la batterie pendant plus de 20 s (au plus une toutes les 10 min).
+  - **Izypower** (pilotée par le cloud, trop lent pour suivre un pic) : préparation (charge en heures creuses, batterie gardée pleine), puis fonctionnement normal pendant le créneau.
+- **Cascade de deux charges : fin du va-et-vient** (corrigé) : quand les deux charges se partagent le surplus, l'ouverture de la première baisse forcément ; le second était alors rebloqué dès que la première repassait sous son seuil (vu sur une installation : ballon libéré puis rebloqué environ 25 fois en 4 h 30, petits pics d'injection à chaque reblocage). Maintenant, une fois libéré, le second reste libre au moins **5 min** ; il n'est rebloqué que si le réseau fournit depuis 60 s, ou si la première reste sous 30 % pendant 2 min.
+- **Guide de paramétrage** : page 68.
+
 ## V2.0.5
 Contient aussi la V2.0.4 (non publiée à part).
 - **📱 Tableau de bord** (adresse **/tableau**, lien « ✨ Tableau de bord » en haut de l'accueil) : une page plus visuelle, pour le téléphone comme pour le PC. Schéma des flux de nouvelle génération (bulles soleil, réseau, panneaux de la batterie, batterie avec l'anneau du SOC, ballon qui se remplit, maison, points animés dans le sens de la puissance), cartes Batterie (autonomie, « pleine dans »), Ballon, **tuiles de mode** (Auto, Marche forcée 1 h, Ballon bloqué), priorité du jour, statistiques sur 7 et 30 jours (kWh, €) et informations (F1ATB, batterie, Wi-Fi, Tempo). Le menu ☰ ramène aux pages de réglage. Sur un **téléphone**, Orkel-ioT ouvre directement le tableau de bord (case page Système).
